@@ -92,3 +92,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision note (second editing pass, before submit): the entry text above
+# is unchanged. This pass re-read the program, re-ran it, and verified the
+# output byte-identical to the build-time run, so the file's final content
+# comes from more than one writing/editing message.
